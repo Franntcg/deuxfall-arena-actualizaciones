@@ -1,0 +1,8 @@
+{
+  "instalador": 1,
+  "parche": 0,
+  "archivos": {},
+  "instaladores": {
+    "android": "https://github.com/Franntcg/deuxfall-arena-actualizaciones/raw/main/Deuxfall-Arena.apk"
+  }
+}
