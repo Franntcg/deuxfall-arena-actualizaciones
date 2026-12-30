@@ -1,21 +1,21 @@
 {
   "instalador": 1,
-  "parche": 3,
+  "parche": 4,
   "archivos": {
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-arena-actualizaciones/main/parches/1-3-android.pck",
-      "bytes": 218024,
-      "sha256": "d17a1aafc3d87eb1a924da43edb07dafdf66e5aeb6ace6f2efc3d57f50a73661"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-arena-actualizaciones/main/parches/1-4-android.pck",
+      "bytes": 4961568,
+      "sha256": "1b77a7ff3df98a5badfa0fe49aa8cfcbd2d5f96f159f1bbc33e90fa156e19c4f"
     },
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-arena-actualizaciones/main/parches/1-3-windows.pck",
-      "bytes": 218024,
-      "sha256": "d17a1aafc3d87eb1a924da43edb07dafdf66e5aeb6ace6f2efc3d57f50a73661"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-arena-actualizaciones/main/parches/1-4-windows.pck",
+      "bytes": 4961568,
+      "sha256": "1b77a7ff3df98a5badfa0fe49aa8cfcbd2d5f96f159f1bbc33e90fa156e19c4f"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-arena-actualizaciones/main/parches/1-3-linux.pck",
-      "bytes": 218024,
-      "sha256": "d17a1aafc3d87eb1a924da43edb07dafdf66e5aeb6ace6f2efc3d57f50a73661"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-arena-actualizaciones/main/parches/1-4-linux.pck",
+      "bytes": 4961568,
+      "sha256": "1b77a7ff3df98a5badfa0fe49aa8cfcbd2d5f96f159f1bbc33e90fa156e19c4f"
     }
   },
   "instaladores": {
