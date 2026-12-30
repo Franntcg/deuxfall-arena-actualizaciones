@@ -3,6 +3,7 @@
   "parche": 0,
   "archivos": {},
   "instaladores": {
-    "android": "https://github.com/Franntcg/deuxfall-arena-actualizaciones/raw/main/Deuxfall-Arena.apk"
+    "android": "https://github.com/Franntcg/deuxfall-arena-actualizaciones/raw/main/Deuxfall-Arena.apk",
+    "windows": "https://github.com/Franntcg/deuxfall-arena-actualizaciones/raw/main/Deuxfall-Arena-PC.exe"
   }
 }
