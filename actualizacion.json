@@ -1,7 +1,23 @@
 {
   "instalador": 1,
-  "parche": 0,
-  "archivos": {},
+  "parche": 1,
+  "archivos": {
+    "android": {
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-arena-actualizaciones/main/parches/1-1-android.pck",
+      "bytes": 67660,
+      "sha256": "b396ff4a6ffe7aef4d307021ebcb762df9568980bace7ea71c3f681ce952f052"
+    },
+    "windows": {
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-arena-actualizaciones/main/parches/1-1-windows.pck",
+      "bytes": 67660,
+      "sha256": "b396ff4a6ffe7aef4d307021ebcb762df9568980bace7ea71c3f681ce952f052"
+    },
+    "linux": {
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-arena-actualizaciones/main/parches/1-1-linux.pck",
+      "bytes": 67660,
+      "sha256": "b396ff4a6ffe7aef4d307021ebcb762df9568980bace7ea71c3f681ce952f052"
+    }
+  },
   "instaladores": {
     "android": "https://github.com/Franntcg/deuxfall-arena-actualizaciones/raw/main/Deuxfall-Arena.apk",
     "windows": "https://github.com/Franntcg/deuxfall-arena-actualizaciones/raw/main/Deuxfall-Arena-PC.exe"
